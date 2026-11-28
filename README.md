@@ -40,13 +40,7 @@ function showREADME() {
 
 <div align="center">
 
-### 📚 currently learning
-
-🏗️ Claude Code  
-⚡ JavaScript
-
-### 🎲 random fact
-
 i mostly build random projects because i think they're cool.
+Adapt or die.
 
 </div>
