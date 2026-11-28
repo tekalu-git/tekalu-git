@@ -50,5 +50,3 @@ function showREADME() {
 i mostly build random projects because i think they're cool.
 
 </div>
-
-> i ♥️ Larping
