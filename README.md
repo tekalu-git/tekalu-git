@@ -41,6 +41,7 @@ function showREADME() {
 <div align="center">
 
 i mostly build random projects because i think they're cool.
+
 Adapt or die.
 
 </div>
